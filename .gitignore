@@ -1,0 +1,7 @@
+fake.csv
+real.csv
+news.csv
+venv/
+__pycache__/
+*.pyc
+.env
